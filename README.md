@@ -63,26 +63,4 @@
 
 <p align="center"><sub>─────── ◇ ───────</sub></p>
 
-<div align="center">
-
-<h2>Contribution trail</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ravin972&theme=dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59820924%3Fu%3D611d7a6951931190fc0d7f53ade7222cd8da3ccf%26v%3D4&style=snake&v=cinematic-snake-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=ravin972&theme=dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59820924%3Fu%3D611d7a6951931190fc0d7f53ade7222cd8da3ccf%26v%3D4&style=snake&v=cinematic-snake-1&mode=dark" width="90%" alt="RAVINDER PANDEY contribution snake" />
-</picture>
-
-</div>
-
-<div align="center">
-
-<h2>Play the next move</h2>
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/chess?username=ravin972&theme=dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59820924%3Fu%3D611d7a6951931190fc0d7f53ade7222cd8da3ccf%26v%3D4&v=cinematic-chess-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/chess?username=ravin972&theme=dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F59820924%3Fu%3D611d7a6951931190fc0d7f53ade7222cd8da3ccf%26v%3D4&v=cinematic-chess-1&mode=dark" width="50%" alt="RAVINDER PANDEY animated chess replay" />
-</picture>
-
-</div>
-
 <p align="center"><sub>─────── ◇ Ravinder Pandey ◇ ───────</sub></p>
