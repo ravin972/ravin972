@@ -1,7 +1,7 @@
 {
   "username": "ravin972",
-  "total_year": 262,
-  "current_streak": 2,
+  "total_year": 263,
+  "current_streak": 3,
   "days": [
     {
       "date": "2025-12-14",
@@ -1845,6 +1845,11 @@
     },
     {
       "date": "2026-12-17",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-18",
       "count": 0,
       "level": 0
     }
